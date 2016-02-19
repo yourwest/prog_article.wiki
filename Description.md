@@ -10,3 +10,6 @@ Welcome to the prog_article wiki!
 Сайт - www.colta.ru (общественное СМИ о культуре и обществе).
 
 Страницы авторов: Максим Семенов (www.colta.ru/authors/346), Василий Корецкий (www.colta.ru/authors/26), Денис Рузаев (www.colta.ru/authors/25).
+
+**UPD**
+
