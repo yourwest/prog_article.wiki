@@ -2,7 +2,9 @@
 
 Проект основывался на статье **Author Verification Using Common N-Gram Profiles of Text Documents by Magdalena Jankowska, Evangelos Milios, Vlado Kesˇelj**
 
-Почитать можно [тут](https://vk.com/doc8177449_437393059?hash=fbdaf0c7fe42545246&dl=2cf29beac174174f8b)
+Почитать можно [тут](https://vk.com/doc8177449_437393059?hash=fbdaf0c7fe42545246&dl=2cf29beac174174f8b).
+
+Более подробное описание на странице Description.
 ***
 
 
